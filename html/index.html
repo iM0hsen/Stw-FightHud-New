@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stw Standalone Hud</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="main-container">
+        <div class="hud-wrap">
+            <!-- Server ticker -->
+            <div class="server-ticker">
+                <span id="ticker-text" class="server-ticker-text">STW FIGHT</span>
+            </div>
+
+            <!-- Main HUD card -->
+            <div class="hud-card">
+                <!-- Top row -->
+                <div class="hud-top">
+                    <div class="orange-bar"></div>
+                    <div class="avatar-box">
+                        <img id="avatarImage" src="https://cdn.discordapp.com/embed/avatars/0.png" alt="avatar" />
+                    </div>
+                    <div class="name-block">
+                        <div class="player-name-container">
+                            <span id="playerName" class="player-name">Player</span>
+                            <span id="playerId" class="player-id">#0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hud-divider"></div>
+
+                <!-- Segments -->
+                <div class="hud-segments">
+                    <!-- Health row - gold -->
+                    <div class="seg-row" id="health-segments">
+                        <div class="seg"><div class="seg-fill seg-orange" id="health-seg-0"></div></div>
+                        <div class="seg"><div class="seg-fill seg-orange" id="health-seg-1"></div></div>
+                        <div class="seg"><div class="seg-fill seg-orange" id="health-seg-2"></div></div>
+                        <div class="seg"><div class="seg-fill seg-orange" id="health-seg-3"></div></div>
+                    </div>
+                    <!-- Shield row - white -->
+                    <div class="seg-row" id="armor-segments">
+                        <div class="seg"><div class="seg-fill seg-white" id="armor-seg-0"></div></div>
+                        <div class="seg"><div class="seg-fill seg-white" id="armor-seg-1"></div></div>
+                        <div class="seg"><div class="seg-fill seg-white" id="armor-seg-2"></div></div>
+                        <div class="seg"><div class="seg-fill seg-white" id="armor-seg-3"></div></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ammo section -->
+            <div class="ammo-container" id="ammoContainer">
+                <div class="weapon-image-container">
+                    <img id="weaponImage" src="" alt="">
+                </div>
+                <div class="ammo-info">
+                    <div class="ammo-clip" id="ammoClip">30</div>
+                    <div class="ammo-reserve" id="ammoReserve">90</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
